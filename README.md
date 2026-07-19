@@ -1,4 +1,4 @@
-# AI Powered Healthcare Diagnosis Assisstant
+# AI Powered Healthcare Diagnosis Assistant
 
 ## OVERVIEW :- This is a Python-based AI Healthcare Diagnosis Assistant Project
 
